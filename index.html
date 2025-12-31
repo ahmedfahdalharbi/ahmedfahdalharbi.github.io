@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed Alharbi | IT & Cybersecurity</title>
+  <meta name="description" content="Ahmed Alharbi — IT Graduate (Cybersecurity & Networking). Projects, experience, certifications, and CV download." />
+  <meta name="theme-color" content="#0b0f17" />
+
+  <!-- Open Graph / LinkedIn -->
+  <meta property="og:title" content="Ahmed Alharbi | IT & Cybersecurity" />
+  <meta property="og:description" content="IT Graduate focused on secure & reliable systems. Projects, experience, certifications, and CV." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-DOMAIN.com" />
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#070a11;
+      --bg2:#0b0f17;
+      --card: rgba(255,255,255,.045);
+      --card2: rgba(255,255,255,.028);
+      --line: rgba(255,255,255,.10);
+      --line2: rgba(255,255,255,.14);
+      --text:#f2f5ff;
+      --muted:#aab2c5;
+
+      --gold:#d6b25e;
+      --gold2:#f1d48b;
+      --ice:#6ee7ff;
+
+      --shadow: 0 26px 90px rgba(0,0,0,.55);
+      --shadow2: 0 18px 45px rgba(0,0,0,.35);
+      --r: 22px;
+      --r2: 16px;
+      --max: 1160px;
+
+      --focus: rgba(110,231,255,.22);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1100px 520px at 10% 0%, rgba(214,178,94,.14), transparent 60%),
+        radial-gradient(900px 520px at 90% 10%, rgba(110,231,255,.12), transparent 55%),
+        radial-gradient(1100px 700px at 50% 100%, rgba(214,178,94,.08), transparent 60%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      overflow-x:hidden;
+    }
+
+    a{color:inherit; text-decoration:none}
+    html{scroll-behavior:smooth}
+
+    /* Better focus for accessibility */
+    a:focus-visible, button:focus-visible{
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+      border-radius: 14px;
+    }
+
+    .wrap{width:min(var(--max), 92vw); margin:0 auto; padding: 18px 0 88px}
+
+    /* Top bar */
+    .top{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(7,10,17,.90), rgba(7,10,17,.58));
+      border-bottom: 1px solid var(--line);
+    }
+    .top .inner{
+      width:min(var(--max), 92vw);
+      margin:0 auto;
+      padding: 14px 0;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+    }
+
+    .brand{display:flex; align-items:center; gap:12px; min-width: 240px}
+    .sig{
+      width:42px; height:42px; border-radius: 14px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(241,212,139,.35), transparent 60%),
+        radial-gradient(circle at 70% 70%, rgba(110,231,255,.20), transparent 60%),
+        rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.10);
+      box-shadow: 0 16px 40px rgba(0,0,0,.45);
+      position:relative;
+      overflow:hidden;
+      flex: 0 0 auto;
+    }
+    .sig:after{
+      content:"";
+      position:absolute; inset:-80px;
+      background: conic-gradient(from 0deg, rgba(214,178,94,.26), rgba(110,231,255,.18), rgba(214,178,94,.26));
+      filter: blur(18px);
+      opacity:.75;
+      animation: spin 9s linear infinite;
+    }
+    @keyframes spin{to{transform: rotate(360deg)}}
+
+    .brand b{letter-spacing:.3px}
+    .brand small{display:block; color:var(--muted); margin-top:2px}
+
+    .nav{display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:flex-end}
+    .pill{
+      padding:9px 12px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size:13px;
+      font-weight:800;
+      transition:.18s ease;
+    }
+    .pill:hover{
+      transform: translateY(-1px);
+      border-color: rgba(214,178,94,.55);
+      color: var(--text);
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 14px;
+      border-radius: 14px;
+      font-weight:900;
+      font-size:13px;
+      transition:.18s ease;
+      white-space:nowrap;
+      user-select:none;
+    }
+    .btn.primary{
+      border:1px solid rgba(214,178,94,.62);
+      background: linear-gradient(135deg, rgba(214,178,94,.22), rgba(110,231,255,.10));
+      box-shadow: 0 14px 40px rgba(214,178,94,.12);
+    }
+    .btn.primary:hover{transform: translateY(-1px); border-color: rgba(241,212,139,.90)}
+    .btn.ghost{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+    }
+    .btn.ghost:hover{transform: translateY(-1px); border-color: rgba(214,178,94,.40); color:var(--text)}
+    .btn svg{width:16px;height:16px}
+
+    /* Cards */
+    .card{
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      background: linear-gradient(180deg, var(--card), var(--card2));
+      box-shadow: var(--shadow);
+    }
+    .pad{padding: 24px}
+    .section{margin-top:16px}
+    .divider{height:1px; background: var(--line); margin: 14px 0}
+
+    /* HERO */
+    .hero{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap:14px;
+      margin-top: 16px;
+      align-items:stretch;
+    }
+    .heroMain{padding: 30px; position:relative; overflow:hidden}
+
+    .heroMain:before{
+      content:"";
+      position:absolute; inset:-180px -220px auto auto;
+      width:520px; height:520px;
+      background: radial-gradient(circle at 30% 30%, rgba(214,178,94,.18), transparent 62%);
+      pointer-events:none;
+    }
+    .heroMain:after{
+      content:"";
+      position:absolute; inset:auto -220px -260px auto;
+      width:560px; height:560px;
+      background: radial-gradient(circle at 35% 35%, rgba(110,231,255,.12), transparent 62%);
+      pointer-events:none;
+    }
+
+    .kicker{display:flex; flex-wrap:wrap; gap:10px; align-items:center; color:var(--muted); font-size:13px}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:8px 10px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background: rgba(255,255,255,.03);
+      font-weight:900;
+    }
+    .dot{
+      width:8px;height:8px;border-radius:999px;
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(214,178,94,.12);
+    }
+
+    h1{
+      margin:14px 0 10px;
+      font-size:44px;
+      line-height:1.06;
+      letter-spacing:-1px;
+    }
+    .grad{
+      background: linear-gradient(135deg, var(--gold2), var(--ice));
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .lead{
+      margin:0;
+      color: var(--muted);
+      font-size:15px;
+      line-height:1.78;
+      max-width: 86ch;
+    }
+
+    .cta{margin-top:18px; display:flex; flex-wrap:wrap; gap:10px}
+
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px}
+    .chip{
+      font-size:12px;
+      color: var(--muted);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      padding:8px 10px;
+      border-radius:999px;
+      font-weight:900;
+    }
+
+    /* Side */
+    .side{padding: 18px; display:flex; flex-direction:column; gap:12px}
+    .panel{
+      border:1px solid var(--line);
+      border-radius: var(--r2);
+      background: rgba(255,255,255,.03);
+      padding: 14px;
+      box-shadow: var(--shadow2);
+    }
+
+    .avatarRow{display:flex; align-items:center; gap:12px}
+    .avatar{
+      width:46px; height:46px; border-radius: 16px;
+      border:1px solid rgba(255,255,255,.12);
+      background:
+        radial-gradient(circle at 30% 30%, rgba(241,212,139,.30), transparent 62%),
+        radial-gradient(circle at 70% 70%, rgba(110,231,255,.16), transparent 62%),
+        rgba(255,255,255,.04);
+      box-shadow: 0 16px 40px rgba(0,0,0,.35);
+      display:grid; place-items:center;
+      font-weight:900; letter-spacing:.4px;
+      color: rgba(242,245,255,.92);
+    }
+
+    .panel b{font-size:13px}
+    .panel p{margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.7}
+
+    .stats{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px}
+    .stat{
+      border:1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      padding: 12px;
+    }
+    .stat .n{font-weight:900; font-size:18px}
+    .stat .l{color:var(--muted); font-size:12px; margin-top:4px}
+
+    /* Layout sections */
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+
+    .secHead{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+      margin-bottom: 12px;
+    }
+    .secHead h2{margin:0; font-size:18px; letter-spacing:-.2px}
+    .secHead p{margin:0; color:var(--muted); font-size:13px; line-height:1.6}
+
+    /* Featured blocks */
+    .featured{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .feat{
+      padding: 18px;
+      border-radius: var(--r);
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      position:relative;
+      overflow:hidden;
+    }
+    .feat:hover{
+      border-color: rgba(241,212,139,.22);
+      transform: translateY(-1px);
+      transition:.18s ease;
+    }
+    .feat:before{
+      content:"";
+      position:absolute; inset:auto -140px -160px auto;
+      width:360px; height:360px;
+      background: radial-gradient(circle at 30% 30%, rgba(214,178,94,.14), transparent 62%);
+      pointer-events:none;
+    }
+    .feat h3{margin:0; font-size:16px}
+    .feat p{margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.7}
+
+    .bullets{
+      margin:12px 0 0;
+      padding:0 0 0 18px;
+      color: var(--muted);
+      font-size:13px;
+      line-height:1.75;
+    }
+    .bullets li{margin:6px 0}
+
+    .meta{margin-top:10px; display:flex; flex-wrap:wrap; gap:8px}
+    .pill2{
+      font-size:11px; font-weight:900;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(214,178,94,.10);
+    }
+    .pill2.alt{background: rgba(110,231,255,.08)}
+
+    /* Timeline */
+    .timeline{display:grid; gap:10px}
+    .titem{
+      display:grid; grid-template-columns: auto 1fr;
+      gap:12px;
+      border:1px solid var(--line);
+      border-radius: var(--r2);
+      background: rgba(255,255,255,.03);
+      padding: 14px;
+    }
+    .pin{
+      width:12px; height:12px; border-radius:999px;
+      background: linear-gradient(135deg, var(--gold2), var(--ice));
+      box-shadow: 0 0 0 6px rgba(214,178,94,.12);
+      margin-top:4px;
+    }
+    .titem b{display:block; font-size:13px}
+    .titem small{display:block; color:var(--muted); margin-top:4px; line-height:1.6}
+
+    /* Contact */
+    .links{display:flex; flex-wrap:wrap; gap:10px}
+    .link{
+      padding:10px 12px;
+      border:1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-weight:900;
+      transition:.18s ease;
+    }
+    .link:hover{transform: translateY(-1px); border-color: rgba(214,178,94,.45); color:var(--text)}
+
+    /* Footer */
+    .footer{
+      margin-top: 18px;
+      padding: 16px;
+      border:1px solid var(--line);
+      border-radius: var(--r);
+      background: rgba(255,255,255,.02);
+      color: var(--muted);
+      font-size:12px;
+      display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    }
+
+    /* Floating CV button (mobile-friendly) */
+    .floatCV{
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      display:none;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero{grid-template-columns:1fr}
+      h1{font-size:34px}
+      .featured{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .nav{justify-content:flex-start}
+      .floatCV{display:block}
+    }
+    @media (prefers-reduced-motion: reduce){
+      .sig:after{animation:none}
+      html{scroll-behavior:auto}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="top">
+    <div class="inner">
+      <div class="brand">
+        <div class="sig" aria-hidden="true"></div>
+        <div>
+          <b>Ahmed Alharbi</b>
+          <small>IT Graduate • Cybersecurity • Networking</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="pill" href="#highlights">Highlights</a>
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#experience">Experience</a>
+        <a class="pill" href="#certs">Certifications</a>
+        <a class="pill" href="#contact">Contact</a>
+
+        <a class="btn ghost" href="https://linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.94 8.5V20H3.5V8.5h3.44Zm.22-3.56a1.98 1.98 0 0 1-1.98 1.98A1.98 1.98 0 0 1 3.2 4.94c0-1.1.89-1.98 1.98-1.98s1.98.89 1.98 1.98ZM20.5 13.1V20h-3.42v-6.06c0-1.52-.03-3.47-2.12-3.47-2.12 0-2.44 1.65-2.44 3.36V20H9.1V8.5h3.28V10h.05c.46-.86 1.58-1.77 3.25-1.77 3.48 0 4.12 2.29 4.12 5.27Z" fill="currentColor"/>
+          </svg>
+          LinkedIn
+        </a>
+
+        <a class="btn primary" href="Ahmed-cv.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3v10m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Download CV
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile floating CV -->
+  <div class="floatCV">
+    <a class="btn primary" href="Ahmed-cv.pdf" download>Download CV</a>
+  </div>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="card heroMain">
+        <div class="kicker">
+          <span class="tag"><span class="dot"></span>Open to IT / Cybersecurity roles</span>
+          <span class="tag">Support • Networking • Security Fundamentals</span>
+        </div>
+
+        <h1>
+          A premium portfolio for<br/>
+          <span class="grad">secure & reliable</span> IT work.
+        </h1>
+
+        <p class="lead">
+          I’m an IT graduate with internship experience in technical support, troubleshooting, installations, device setup, and reporting.
+          I focus on cybersecurity and networking, and I build systems that stay stable, secure, and easy to support.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+
+        <div class="chips" aria-label="Keywords">
+          <span class="chip">Windows • Linux</span>
+          <span class="chip">TCP/IP • Routing</span>
+          <span class="chip">Troubleshooting</span>
+          <span class="chip">System Setup</span>
+          <span class="chip">Documentation</span>
+          <span class="chip">Security+</span>
+        </div>
+      </div>
+
+      <aside class="card side">
+        <div class="panel">
+          <div class="avatarRow">
+            <div class="avatar" aria-hidden="true">AA</div>
+            <div>
+              <b>Quick Profile</b>
+              <p style="margin-top:6px">
+                Saudi Arabia • Arabic (Native) • English (Good)
+              </p>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat"><div class="n">2025</div><div class="l">Graduated</div></div>
+            <div class="stat"><div class="n">4.24</div><div class="l">GPA / 5.00</div></div>
+          </div>
+        </div>
+
+        <div class="panel" id="highlights">
+          <b>Highlights</b>
+          <p>
+            • Strong troubleshooting mindset<br/>
+            • Clear documentation & reporting<br/>
+            • Security+ aligned fundamentals<br/>
+            • Customer support & issue tracking
+          </p>
+        </div>
+
+        </div>
+      </aside>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section card pad">
+      <div class="secHead">
+        <div>
+          <h2>Featured Projects</h2>
+        </div>
+      </div>
+
+      <div class="featured">
+        <article class="feat">
+          <h3>University Housing System</h3>
+          <p>
+            Graduation project for managing university housing operations. Adopted by the university due to quality and usefulness.
+          </p>
+          <div class="meta">
+            <span class="pill2">Graduation Project</span>
+            <span class="pill2 alt">Adopted</span>
+            <span class="pill2">Operations</span>
+          </div>
+
+          <div class="divider"></div>
+
+          <ul class="bullets">
+            <li><b>My role:</b> Requirements, UI/UX, database planning, testing, documentation.</li>
+            <li><b>Outcome:</b> Improved workflow and reduced manual effort for housing operations.</li>
+          </ul>
+        </article>
+
+      
+
+          <div class="divider"></div>
+
+          <ul class="bullets">
+            <li><b>Focus:</b> clean typography, strong hierarchy, and mobile responsiveness.</li>
+            <li><b>Next:</b> Publish link on LinkedIn → Featured + add 2–3 project screenshots.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS + CERTS -->
+    <section class="section grid2">
+      <div id="skills" class="card pad">
+        <div class="secHead">
+          <div><h2>Skills</h2><p>Short, clear, and ATS-friendly.</p></div>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Technical Support</span>
+          <span class="chip">Troubleshooting</span>
+          <span class="chip">Windows</span>
+          <span class="chip">Linux</span>
+          <span class="chip">TCP/IP</span>
+          <span class="chip">Routing (Basics)</span>
+          <span class="chip">Installation & Setup</span>
+          <span class="chip">User Support</span>
+          <span class="chip">Documentation</span>
+          <span class="chip">Microsoft Office</span>
+        </div>
+      </div>
+
+      <div id="certs" class="card pad">
+        <div class="secHead">
+          <div><h2>Certifications</h2><p>Core credentials for cybersecurity.</p></div>
+        </div>
+
+        <div class="chips">
+          <span class="chip">CompTIA Security+ (SY0-701)</span>
+          <span class="chip">CompTIA Network+</span>
+          <span class="chip">CompTIA CySA+</span>
+          <span class="chip">Cybersecurity Introduction (2024)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE + EDUCATION -->
+    <section class="section grid2">
+      <div id="experience" class="card pad">
+        <div class="secHead">
+          <div><h2>Experience</h2><p>Hands-on internship with real deliverables.</p></div>
+        </div>
+
+        <div class="timeline">
+          <div class="titem">
+            <div class="pin"></div>
+            <div>
+              <b>IT Intern — Ministry of Communications and Information Technology</b>
+              <small>Jun 23, 2024 – Aug 1, 2024</small>
+              <small>
+                • Troubleshooting and resolving user issues<br/>
+                • Installing software and configuring devices<br/>
+                • Daily/weekly reporting and documentation
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="education" class="card pad">
+        <div class="secHead">
+          <div><h2>Education</h2><p>Academic background.</p></div>
+        </div>
+
+        <div class="timeline">
+          <div class="titem">
+            <div class="pin"></div>
+            <div>
+              <b>Bachelor of Information Technology</b>
+              <small>Islamic University of Madinah</small>
+              <small>Graduated: June 2025 • GPA: 4.24 / 5.00</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section card pad">
+      <div class="secHead">
+        <div><h2>Contact</h2><p>Let’s connect for IT / cybersecurity opportunities.</p></div>
+      </div>
+
+      <div class="links">
+        <a class="link" href="mailto:ahmedfa054@gmail.com">ahmedfa054@gmail.com</a>
+        <a class="link" href="tel:+966547021805">+966 54 702 1805</a>
+        <a class="link" href="https://wa.me/966547021805" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a class="link" href="https://linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="link" href="Ahmed-cv.pdf" download>Download CV</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>© <span id="year"></span> Ahmed Alharbi</div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

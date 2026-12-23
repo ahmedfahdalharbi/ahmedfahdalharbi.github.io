@@ -1,646 +1,418 @@
-<!doctype html>
-<html lang="en" dir="ltr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ahmed Alharbi | IT & Cybersecurity</title>
-  <meta name="description" content="Ahmed Alharbi — IT Graduate (Cybersecurity & Networking). Projects, experience, certifications, and CV download." />
-  <meta name="theme-color" content="#0b0f17" />
-
-  <!-- Open Graph / LinkedIn -->
-  <meta property="og:title" content="Ahmed Alharbi | IT & Cybersecurity" />
-  <meta property="og:description" content="IT Graduate focused on secure & reliable systems. Projects, experience, certifications, and CV." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://YOUR-DOMAIN.com" />
-  <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    :root{
-      --bg:#070a11;
-      --bg2:#0b0f17;
-      --card: rgba(255,255,255,.045);
-      --card2: rgba(255,255,255,.028);
-      --line: rgba(255,255,255,.10);
-      --line2: rgba(255,255,255,.14);
-      --text:#f2f5ff;
-      --muted:#aab2c5;
-
-      --gold:#d6b25e;
-      --gold2:#f1d48b;
-      --ice:#6ee7ff;
-
-      --shadow: 0 26px 90px rgba(0,0,0,.55);
-      --shadow2: 0 18px 45px rgba(0,0,0,.35);
-      --r: 22px;
-      --r2: 16px;
-      --max: 1160px;
-
-      --focus: rgba(110,231,255,.22);
-    }
-
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--text);
-      background:
-        radial-gradient(1100px 520px at 10% 0%, rgba(214,178,94,.14), transparent 60%),
-        radial-gradient(900px 520px at 90% 10%, rgba(110,231,255,.12), transparent 55%),
-        radial-gradient(1100px 700px at 50% 100%, rgba(214,178,94,.08), transparent 60%),
-        linear-gradient(180deg, var(--bg), var(--bg2));
-      overflow-x:hidden;
-    }
-
-    a{color:inherit; text-decoration:none}
-    html{scroll-behavior:smooth}
-
-    /* Better focus for accessibility */
-    a:focus-visible, button:focus-visible{
-      outline: 2px solid var(--focus);
-      outline-offset: 3px;
-      border-radius: 14px;
-    }
-
-    .wrap{width:min(var(--max), 92vw); margin:0 auto; padding: 18px 0 88px}
-
-    /* Top bar */
-    .top{
-      position:sticky; top:0; z-index:50;
-      backdrop-filter: blur(14px);
-      background: linear-gradient(to bottom, rgba(7,10,17,.90), rgba(7,10,17,.58));
-      border-bottom: 1px solid var(--line);
-    }
-    .top .inner{
-      width:min(var(--max), 92vw);
-      margin:0 auto;
-      padding: 14px 0;
-      display:flex; align-items:center; justify-content:space-between; gap:12px;
-    }
-
-    .brand{display:flex; align-items:center; gap:12px; min-width: 240px}
-    .sig{
-      width:42px; height:42px; border-radius: 14px;
-      background:
-        radial-gradient(circle at 30% 30%, rgba(241,212,139,.35), transparent 60%),
-        radial-gradient(circle at 70% 70%, rgba(110,231,255,.20), transparent 60%),
-        rgba(255,255,255,.05);
-      border: 1px solid rgba(255,255,255,.10);
-      box-shadow: 0 16px 40px rgba(0,0,0,.45);
-      position:relative;
-      overflow:hidden;
-      flex: 0 0 auto;
-    }
-    .sig:after{
-      content:"";
-      position:absolute; inset:-80px;
-      background: conic-gradient(from 0deg, rgba(214,178,94,.26), rgba(110,231,255,.18), rgba(214,178,94,.26));
-      filter: blur(18px);
-      opacity:.75;
-      animation: spin 9s linear infinite;
-    }
-    @keyframes spin{to{transform: rotate(360deg)}}
-
-    .brand b{letter-spacing:.3px}
-    .brand small{display:block; color:var(--muted); margin-top:2px}
-
-    .nav{display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:flex-end}
-    .pill{
-      padding:9px 12px;
-      border:1px solid var(--line);
-      border-radius:999px;
-      background: rgba(255,255,255,.03);
-      color: var(--muted);
-      font-size:13px;
-      font-weight:800;
-      transition:.18s ease;
-    }
-    .pill:hover{
-      transform: translateY(-1px);
-      border-color: rgba(214,178,94,.55);
-      color: var(--text);
-    }
-
-    .btn{
-      display:inline-flex; align-items:center; justify-content:center; gap:8px;
-      padding:10px 14px;
-      border-radius: 14px;
-      font-weight:900;
-      font-size:13px;
-      transition:.18s ease;
-      white-space:nowrap;
-      user-select:none;
-    }
-    .btn.primary{
-      border:1px solid rgba(214,178,94,.62);
-      background: linear-gradient(135deg, rgba(214,178,94,.22), rgba(110,231,255,.10));
-      box-shadow: 0 14px 40px rgba(214,178,94,.12);
-    }
-    .btn.primary:hover{transform: translateY(-1px); border-color: rgba(241,212,139,.90)}
-    .btn.ghost{
-      border:1px solid var(--line);
-      background: rgba(255,255,255,.03);
-      color: var(--muted);
-    }
-    .btn.ghost:hover{transform: translateY(-1px); border-color: rgba(214,178,94,.40); color:var(--text)}
-    .btn svg{width:16px;height:16px}
-
-    /* Cards */
-    .card{
-      border:1px solid var(--line);
-      border-radius: var(--r);
-      background: linear-gradient(180deg, var(--card), var(--card2));
-      box-shadow: var(--shadow);
-    }
-    .pad{padding: 24px}
-    .section{margin-top:16px}
-    .divider{height:1px; background: var(--line); margin: 14px 0}
-
-    /* HERO */
-    .hero{
-      display:grid;
-      grid-template-columns: 1.25fr .75fr;
-      gap:14px;
-      margin-top: 16px;
-      align-items:stretch;
-    }
-    .heroMain{padding: 30px; position:relative; overflow:hidden}
-
-    .heroMain:before{
-      content:"";
-      position:absolute; inset:-180px -220px auto auto;
-      width:520px; height:520px;
-      background: radial-gradient(circle at 30% 30%, rgba(214,178,94,.18), transparent 62%);
-      pointer-events:none;
-    }
-    .heroMain:after{
-      content:"";
-      position:absolute; inset:auto -220px -260px auto;
-      width:560px; height:560px;
-      background: radial-gradient(circle at 35% 35%, rgba(110,231,255,.12), transparent 62%);
-      pointer-events:none;
-    }
-
-    .kicker{display:flex; flex-wrap:wrap; gap:10px; align-items:center; color:var(--muted); font-size:13px}
-    .tag{
-      display:inline-flex; align-items:center; gap:8px;
-      padding:8px 10px;
-      border:1px solid var(--line);
-      border-radius:999px;
-      background: rgba(255,255,255,.03);
-      font-weight:900;
-    }
-    .dot{
-      width:8px;height:8px;border-radius:999px;
-      background: var(--gold);
-      box-shadow: 0 0 0 6px rgba(214,178,94,.12);
-    }
-
-    h1{
-      margin:14px 0 10px;
-      font-size:44px;
-      line-height:1.06;
-      letter-spacing:-1px;
-    }
-    .grad{
-      background: linear-gradient(135deg, var(--gold2), var(--ice));
-      -webkit-background-clip:text; background-clip:text; color:transparent;
-    }
-    .lead{
-      margin:0;
-      color: var(--muted);
-      font-size:15px;
-      line-height:1.78;
-      max-width: 86ch;
-    }
-
-    .cta{margin-top:18px; display:flex; flex-wrap:wrap; gap:10px}
-
-    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px}
-    .chip{
-      font-size:12px;
-      color: var(--muted);
-      border:1px solid var(--line);
-      background: rgba(255,255,255,.03);
-      padding:8px 10px;
-      border-radius:999px;
-      font-weight:900;
-    }
-
-    /* Side */
-    .side{padding: 18px; display:flex; flex-direction:column; gap:12px}
-    .panel{
-      border:1px solid var(--line);
-      border-radius: var(--r2);
-      background: rgba(255,255,255,.03);
-      padding: 14px;
-      box-shadow: var(--shadow2);
-    }
-
-    .avatarRow{display:flex; align-items:center; gap:12px}
-    .avatar{
-      width:46px; height:46px; border-radius: 16px;
-      border:1px solid rgba(255,255,255,.12);
-      background:
-        radial-gradient(circle at 30% 30%, rgba(241,212,139,.30), transparent 62%),
-        radial-gradient(circle at 70% 70%, rgba(110,231,255,.16), transparent 62%),
-        rgba(255,255,255,.04);
-      box-shadow: 0 16px 40px rgba(0,0,0,.35);
-      display:grid; place-items:center;
-      font-weight:900; letter-spacing:.4px;
-      color: rgba(242,245,255,.92);
-    }
-
-    .panel b{font-size:13px}
-    .panel p{margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.7}
-
-    .stats{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px}
-    .stat{
-      border:1px solid var(--line);
-      border-radius: 16px;
-      background: rgba(255,255,255,.03);
-      padding: 12px;
-    }
-    .stat .n{font-weight:900; font-size:18px}
-    .stat .l{color:var(--muted); font-size:12px; margin-top:4px}
-
-    /* Layout sections */
-    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
-
-    .secHead{
-      display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
-      margin-bottom: 12px;
-    }
-    .secHead h2{margin:0; font-size:18px; letter-spacing:-.2px}
-    .secHead p{margin:0; color:var(--muted); font-size:13px; line-height:1.6}
-
-    /* Featured blocks */
-    .featured{
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap:14px;
-    }
-    .feat{
-      padding: 18px;
-      border-radius: var(--r);
-      border:1px solid var(--line);
-      background: rgba(255,255,255,.03);
-      position:relative;
-      overflow:hidden;
-    }
-    .feat:hover{
-      border-color: rgba(241,212,139,.22);
-      transform: translateY(-1px);
-      transition:.18s ease;
-    }
-    .feat:before{
-      content:"";
-      position:absolute; inset:auto -140px -160px auto;
-      width:360px; height:360px;
-      background: radial-gradient(circle at 30% 30%, rgba(214,178,94,.14), transparent 62%);
-      pointer-events:none;
-    }
-    .feat h3{margin:0; font-size:16px}
-    .feat p{margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.7}
-
-    .bullets{
-      margin:12px 0 0;
-      padding:0 0 0 18px;
-      color: var(--muted);
-      font-size:13px;
-      line-height:1.75;
-    }
-    .bullets li{margin:6px 0}
-
-    .meta{margin-top:10px; display:flex; flex-wrap:wrap; gap:8px}
-    .pill2{
-      font-size:11px; font-weight:900;
-      padding:6px 10px;
-      border-radius:999px;
-      border:1px solid var(--line);
-      background: rgba(214,178,94,.10);
-    }
-    .pill2.alt{background: rgba(110,231,255,.08)}
-
-    /* Timeline */
-    .timeline{display:grid; gap:10px}
-    .titem{
-      display:grid; grid-template-columns: auto 1fr;
-      gap:12px;
-      border:1px solid var(--line);
-      border-radius: var(--r2);
-      background: rgba(255,255,255,.03);
-      padding: 14px;
-    }
-    .pin{
-      width:12px; height:12px; border-radius:999px;
-      background: linear-gradient(135deg, var(--gold2), var(--ice));
-      box-shadow: 0 0 0 6px rgba(214,178,94,.12);
-      margin-top:4px;
-    }
-    .titem b{display:block; font-size:13px}
-    .titem small{display:block; color:var(--muted); margin-top:4px; line-height:1.6}
-
-    /* Contact */
-    .links{display:flex; flex-wrap:wrap; gap:10px}
-    .link{
-      padding:10px 12px;
-      border:1px solid var(--line);
-      border-radius: 14px;
-      background: rgba(255,255,255,.03);
-      color: var(--muted);
-      font-weight:900;
-      transition:.18s ease;
-    }
-    .link:hover{transform: translateY(-1px); border-color: rgba(214,178,94,.45); color:var(--text)}
-
-    /* Footer */
-    .footer{
-      margin-top: 18px;
-      padding: 16px;
-      border:1px solid var(--line);
-      border-radius: var(--r);
-      background: rgba(255,255,255,.02);
-      color: var(--muted);
-      font-size:12px;
-      display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;
-    }
-
-    /* Floating CV button (mobile-friendly) */
-    .floatCV{
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 60;
-      display:none;
-    }
-
-    /* Responsive */
-    @media (max-width: 980px){
-      .hero{grid-template-columns:1fr}
-      h1{font-size:34px}
-      .featured{grid-template-columns:1fr}
-      .grid2{grid-template-columns:1fr}
-      .nav{justify-content:flex-start}
-      .floatCV{display:block}
-    }
-    @media (prefers-reduced-motion: reduce){
-      .sig:after{animation:none}
-      html{scroll-behavior:auto}
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Al-Harbi | IT Support, Networking & Digital Transformation</title>
+<meta name="description" content="Ahmed Al-Harbi – IT graduate and CompTIA Security+ certified, focused on IT support, networking and digital transformation. Based in Saudi Arabia, available immediately.">
+<meta property="og:title" content="Ahmed Al-Harbi | IT Support, Networking & Digital Transformation">
+<meta property="og:description" content="IT graduate · CompTIA Security+ · Available immediately in Saudi Arabia">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f5f8,#0b0f17);--paper:light-dark(#ffffff,#121826);--ink:light-dark(#0d1422,#e8edf6);--mut:light-dark(#566176,#97a3b8);
+ --line:light-dark(#dde3ec,#222b3c);--acc:#2453ff;--acc-soft:light-dark(#e7ecff,#18224a);--night:#0b1220;--night2:#111a2e;--go:#18b26b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 10px}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+.sub{color:var(--mut);max-width:620px;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:12px;font:600 15px Inter,sans-serif;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--acc);transform:translateY(-1px)}.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}.btn.p:hover{background:#1840d9}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
-  <header class="top">
-    <div class="inner">
-      <div class="brand">
-        <div class="sig" aria-hidden="true"></div>
-        <div>
-          <b>Ahmed Alharbi</b>
-          <small>IT Graduate • Cybersecurity • Networking</small>
-        </div>
-      </div>
 
-      <nav class="nav" aria-label="Primary">
-        <a class="pill" href="#highlights">Highlights</a>
-        <a class="pill" href="#projects">Projects</a>
-        <a class="pill" href="#skills">Skills</a>
-        <a class="pill" href="#experience">Experience</a>
-        <a class="pill" href="#certs">Certifications</a>
-        <a class="pill" href="#contact">Contact</a>
+<style>
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font:700 17px "Space Grotesk",sans-serif}
+.mk{width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:14px;position:relative}
+.mk::after{content:"";position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border-radius:50%;background:var(--go);border:2px solid var(--bg)}
+.nl{display:flex;gap:26px;font-size:14.5px;color:var(--mut)}.nl a:hover{color:var(--ink)}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--acc)}
+@media(max-width:900px){.nl{display:none}}
+</style>
+<header><nav class="w">
+ <a class="brand" href="#top"><span class="mk">AH</span>Ahmed Al-Harbi</a>
+ <div class="nl"><a href="#work">Experience</a><a href="#case">Project</a><a href="#toolkit">Toolkit</a><a href="#creds">Credentials</a><a href="#ask">Assistant</a></div>
+ <a class="btn p" href="Ahmed-cv.pdf" download style="min-height:42px;padding:8px 18px">Download CV</a>
+</nav><div id="prog"></div></header>
 
-        <a class="btn ghost" href="https://linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6.94 8.5V20H3.5V8.5h3.44Zm.22-3.56a1.98 1.98 0 0 1-1.98 1.98A1.98 1.98 0 0 1 3.2 4.94c0-1.1.89-1.98 1.98-1.98s1.98.89 1.98 1.98ZM20.5 13.1V20h-3.42v-6.06c0-1.52-.03-3.47-2.12-3.47-2.12 0-2.44 1.65-2.44 3.36V20H9.1V8.5h3.28V10h.05c.46-.86 1.58-1.77 3.25-1.77 3.48 0 4.12 2.29 4.12 5.27Z" fill="currentColor"/>
-          </svg>
-          LinkedIn
-        </a>
+<style>
+.hero{padding:56px 0 40px;background:radial-gradient(800px 420px at 78% 30%,var(--acc-soft),transparent 70%)}
+.hg{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:36px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;padding:7px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.live{width:9px;height:9px;border-radius:50%;background:var(--go);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(24,178,107,.55)}70%{box-shadow:0 0 0 9px rgba(24,178,107,0)}100%{box-shadow:0 0 0 0 rgba(24,178,107,0)}}
+h1{font-size:clamp(44px,6.6vw,80px);line-height:.98;margin:20px 0 0;letter-spacing:-.04em}
+.typed{margin-top:16px;font:600 clamp(19px,2.2vw,24px) "Space Grotesk",sans-serif;min-height:1.4em}
+.typed i{display:inline-block;width:3px;height:1em;background:var(--acc);margin-left:3px;vertical-align:-2px;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.hero p.in{color:var(--mut);font-size:17.5px;max-width:520px;margin:16px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.topo{position:relative;background:var(--night);border-radius:22px;padding:14px;box-shadow:0 40px 90px -30px rgba(13,20,34,.55);color:#dfe7f5}
+.topo svg{display:block;width:100%;height:auto}
+.tlabel{position:absolute;left:22px;top:18px;font:500 12.5px "JetBrains Mono",monospace;color:#8fa2c3}
+.node{cursor:pointer}.node circle.ring{fill:#111d35;stroke:#2c3c5e;stroke-width:1.5;transition:.2s}
+.node:hover circle.ring,.node.on circle.ring{stroke:var(--acc);fill:#16275a}
+.node text{fill:#cfd9ea;font:600 12.5px Inter,sans-serif}
+.node .ico{fill:none;stroke:#9fb4ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.link{stroke:#26365a;stroke-width:1.6;fill:none}
+.pkt{fill:#6f8dff}
+.info{margin:10px 6px 4px;background:#0f1a30;border:1px solid #22325a;border-radius:14px;padding:14px 16px;min-height:86px}
+.info b{font:600 15px "Space Grotesk",sans-serif;color:#fff}.info p{margin:4px 0 0;font-size:14.5px;color:#b9c6dc}
+.hint{font:12.5px "JetBrains Mono",monospace;color:#7c8eae;margin:8px 8px 2px}
+@media(max-width:940px){.hg{grid-template-columns:minmax(0,1fr)}.hero{padding-top:36px}}
+@media(max-width:600px){.node text{font-size:19px}.node circle.ring{r:29}.tlabel{display:none}}
+</style>
+<section class="hero" id="top"><div class="w hg">
+ <div>
+  <span class="pill"><span class="live"></span>Available immediately · Riyadh, Saudi Arabia</span>
+  <h1>Ahmed<br>Al-Harbi</h1>
+  <div class="typed" aria-live="polite"><span id="ty">IT Support &amp; Networking</span><i></i></div>
+  <p class="in">IT graduate and CompTIA Security+ certified. I keep systems secure, running and easy to use – from the help desk to the network, and from access permissions to Digital Government Authority (DGA) standards.</p>
+  <div class="cta"><a class="btn p" href="Ahmed-cv.pdf" download>Download CV</a><a class="btn" href="#ask">Ask my assistant</a><a class="btn" href="https://www.linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+ <div class="topo" aria-label="Interactive map of what I work on">
+  <div class="tlabel">ahmed.network – live</div>
+  <svg id="map" viewBox="0 0 620 400" role="img" aria-label="Network map: users, help desk, core switch, security, access control, web and CMS, DGA standards, analytics"></svg>
+  <div class="info" id="info" aria-live="polite"><b>Tap any node</b><p>Each part of this network is something I've worked on. Pick one to see how.</p></div>
+  <div class="hint">↳ packets show how a request moves from user to service</div>
+ </div>
+</div></section>
 
-        <a class="btn primary" href="Ahmed-cv.pdf" download>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 3v10m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-          Download CV
-        </a>
-      </nav>
-    </div>
-  </header>
+<style>
+.band{background:var(--night);color:#e8eef8}
+.fig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fig div{padding:34px 22px;border-left:1px solid #1c2740}.fig div:first-child{border-left:0}
+.fig b{display:block;font:700 clamp(38px,5vw,60px)/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.fig b em{font-style:normal;color:#7d97ff}
+.fig span{display:block;margin-top:10px;color:#9eabc4;font-size:14.5px;max-width:220px}
+@media(max-width:760px){.fig{grid-template-columns:repeat(2,minmax(0,1fr))}.fig div:nth-child(3){border-left:0}.fig div:nth-child(n+3){border-top:1px solid #1c2740}}
+</style>
+<section class="band"><div class="w fig">
+ <div><b data-n="63">0</b><span>Entities reviewed against DGA standards</span></div>
+ <div><b data-n="21">0</b><span>Team members I led on that review</span></div>
+ <div><b data-n="84" data-s="%">0</b><span>Completion rate the team reached</span></div>
+ <div><b data-n="4.24" data-d="2">0</b><span>GPA out of 5 – B.Sc. Information Technology</span></div>
+</div></section>
 
-  <!-- Mobile floating CV -->
-  <div class="floatCV">
-    <a class="btn primary" href="Ahmed-cv.pdf" download>Download CV</a>
+<style>
+.sec{padding:96px 0}
+.jobs{display:grid;gap:22px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px}
+.job .when{font:600 14px "JetBrains Mono",monospace;color:var(--acc)}
+.job .where{color:var(--mut);font-size:14px;margin-top:4px}
+.job h3{margin:0;font-size:23px}.job .org{color:var(--mut);margin-top:2px}
+.job ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.job li{position:relative;padding-left:22px}.job li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:3px;background:var(--acc)}
+.job li b{font-weight:600}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr);gap:8px;padding:24px}}
+</style>
+<section class="sec" id="work"><div class="w">
+ <h2 class="rv">Where I've made an impact</h2>
+ <p class="sub rv">Hands-on work in university and government IT environments.</p>
+ <div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.case{background:var(--paper);border-block:1px solid var(--line)}
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.tags span{display:inline-block;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--acc-soft);color:var(--acc);margin:0 8px 8px 0}
+.case h3{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:8px 0 12px}
+.pso{display:grid;gap:16px;margin-top:22px}
+.pso div{border-left:3px solid var(--line);padding-left:16px}.pso b{display:block;font:600 15px "Space Grotesk",sans-serif}.pso p{margin:2px 0 0;color:var(--mut)}
+.steps{display:grid;gap:12px;counter-reset:s}
+.st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center;padding:16px;border:1.5px solid var(--line);border-radius:16px;background:var(--bg);cursor:pointer;transition:.25s}
+.st .n{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font:700 18px "Space Grotesk",sans-serif;background:var(--paper);border:1.5px solid var(--line)}
+.st b{font:600 16px "Space Grotesk",sans-serif}.st small{display:block;color:var(--mut);font-size:14px}
+.st.on{border-color:var(--acc);background:var(--acc-soft)}.st.on .n{background:var(--acc);border-color:var(--acc);color:#fff}
+@media(max-width:860px){.cg{grid-template-columns:minmax(0,1fr);gap:30px}}
+</style>
+<section class="sec case" id="case"><div class="w cg">
+ <div class="rv">
+  <div class="tags"><span>Graduation project</span><span>Adopted by the university</span></div>
+  <h3>University Housing Management System</h3>
+  <p style="color:var(--mut);margin:0">A web-based system our student team built at the Islamic University of Madinah – now officially used by the university to manage student housing.</p>
+  <div class="pso">
+   <div><b>The problem</b><p>Housing requests, room assignments and student records were handled manually.</p></div>
+   <div><b>What we built</b><p>One system for reservations, student tracking and status management, with role-based access control so each user only sees what their role allows. I worked on the system structure, the interface and access control in an Agile team.</p></div>
+   <div><b>The result</b><p>Officially adopted by the university.</p></div>
   </div>
+ </div>
+ <div class="steps rv" id="steps" aria-label="How the system works"></div>
+</div></section>
 
-  <main class="wrap">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="card heroMain">
-        <div class="kicker">
-          <span class="tag"><span class="dot"></span>Open to IT / Cybersecurity roles</span>
-          <span class="tag">Support • Networking • Security Fundamentals</span>
-        </div>
+<style>
+.tk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.fl button{min-height:42px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.fl button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sk{display:flex;flex-wrap:wrap;gap:10px}
+.sk span{padding:10px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-size:15px;transition:.3s}
+.sk span.off{opacity:.2;transform:scale(.97)}
+.term{background:var(--night);border-radius:20px;overflow:hidden;font:14px/1.65 "JetBrains Mono",monospace;color:#d4def0;box-shadow:0 30px 70px -30px rgba(13,20,34,.6)}
+.tb{display:flex;gap:7px;align-items:center;padding:12px 16px;background:var(--night2);font-size:12px;color:#7f8fac}.tb i{width:11px;height:11px;border-radius:50%}
+#tout{height:290px;overflow-y:auto;padding:16px 18px;white-space:pre-wrap}
+#tout .c{color:#8aa4ff}#tout .k{color:#4fd896}#tout .m{color:#7f8fac}
+.tc{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 14px}
+.tc button{font:13px "JetBrains Mono",monospace;background:#16213a;border:1px solid #26365a;color:#b9c8ea;border-radius:8px;padding:7px 11px;min-height:36px;cursor:pointer}
+.ti{display:flex;gap:10px;align-items:center;padding:12px 18px;border-top:1px solid #1c2740}.ti label{color:#4fd896}
+#tcmd{flex:1;background:none;border:0;outline:0;color:#fff;font:16px "JetBrains Mono",monospace;min-height:30px}
+@media(max-width:900px){.tk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="toolkit"><div class="w">
+ <h2 class="rv">Toolkit</h2>
+ <p class="sub rv">Filter my skills by area – or explore them the IT way in the terminal.</p>
+ <div class="tk">
+  <div class="rv"><div class="fl" id="fl" role="group" aria-label="Skill areas"></div><div class="sk" id="sk"></div></div>
+  <div class="term rv" role="region" aria-label="Interactive terminal">
+   <div class="tb"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span style="margin-left:8px">ahmed@portfolio:~</span></div>
+   <div id="tout" aria-live="polite"></div>
+   <div class="tc" id="tc"></div>
+   <form class="ti" id="tf" autocomplete="off"><label for="tcmd">$</label><input id="tcmd" placeholder="type help" aria-label="Terminal command" spellcheck="false"></form>
+  </div>
+ </div>
+</div></section>
 
-        <h1>
-          A premium portfolio for<br/>
-          <span class="grad">secure & reliable</span> IT work.
-        </h1>
+<style>
+.creds{background:var(--paper);border-block:1px solid var(--line)}
+.crg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.cr{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--bg)}
+.cr.main{background:var(--night);color:#eaf0fa;border-color:var(--night);display:flex;flex-direction:column;justify-content:space-between;min-height:240px}
+.cr.main .big{font:700 clamp(40px,5vw,58px)/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+.cr.main .big em{font-style:normal;color:#7d97ff}
+.cr .lbl{font-size:13.5px;color:var(--mut)}.cr.main .lbl{color:#9eabc4}
+.cr h3{margin:6px 0 4px;font-size:20px}.cr p{margin:0;color:var(--mut);font-size:14.5px}
+.cr.main p{color:#b8c4da}
+.stack{display:grid;gap:18px}
+@media(max-width:900px){.crg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec creds" id="creds"><div class="w">
+ <h2 class="rv">Credentials</h2>
+ <p class="sub rv">Verified certification and academic background.</p>
+ <div class="crg">
+  <div class="cr main rv"><div><div class="lbl">CompTIA · SY0-701</div><div class="big">Security<em>+</em></div></div><p>Issued Dec 2025 · Valid until Dec 2028</p></div>
+  <div class="cr rv"><div class="lbl">Islamic University of Madinah · 2020–2025</div><h3>B.Sc. Information Technology</h3><p>GPA 4.24 / 5</p></div>
+  <div class="stack">
+   <div class="cr rv"><div class="lbl">Kanz · Jul 2026</div><h3>AI Training Hackathon</h3><p>Certificate of participation</p></div>
+   <div class="cr rv"><div class="lbl">Training · 2025</div><h3>Preparation courses</h3><p>CompTIA Network+ and CySA+</p></div>
+  </div>
+ </div>
+</div></section>
 
-        <p class="lead">
-          I’m an IT graduate with internship experience in technical support, troubleshooting, installations, device setup, and reporting.
-          I focus on cybersecurity and networking, and I build systems that stay stable, secure, and easy to support.
-        </p>
+<style>
+.ak{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.chat{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 70px -40px rgba(13,20,34,.45)}
+.ch{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.av{width:40px;height:40px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 13px "Space Grotesk",sans-serif}
+.ch small{display:block;color:var(--mut);font-size:13px}
+#log{height:370px;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:12px;background:var(--bg)}
+.m{max-width:86%;padding:12px 16px;border-radius:16px;font-size:15px;white-space:pre-line}
+.m.b{background:var(--paper);border:1px solid var(--line);border-top-left-radius:5px;align-self:flex-start}
+.m.u{background:var(--acc);color:#fff;border-top-right-radius:5px;align-self:flex-end}
+.m[dir=rtl]{text-align:right}
+.dots{align-self:flex-start;display:flex;gap:4px;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--mut);animation:jmp 1s infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes jmp{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.sg{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px 0}
+.sg button{font:500 13.5px Inter,"IBM Plex Sans Arabic",sans-serif;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);min-height:38px;cursor:pointer}
+.sg button:hover{border-color:var(--acc);color:var(--acc)}
+.ci{display:flex;gap:10px;padding:14px 16px}
+.ci input{flex:1;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:0 14px;font:16px Inter,"IBM Plex Sans Arabic",sans-serif}
+.ci input:focus{border-color:var(--acc);outline:0}
+.note{font-size:14px;color:var(--mut);border-left:3px solid var(--acc);padding-left:14px;margin-top:20px}
+@media(max-width:900px){.ak{grid-template-columns:minmax(0,1fr)}#log{height:320px}}
+</style>
+<section class="sec" id="ask"><div class="w ak">
+ <div class="rv"><h2>Ask my assistant</h2><p class="sub" style="margin-bottom:0">Short on time? Ask about my experience, skills, certifications or availability – in English or Arabic – and get an instant answer.</p>
+  <p class="note">It answers only from my CV, so every answer is accurate. Anything it doesn't know goes straight to my email.</p></div>
+ <div class="chat rv">
+  <div class="ch"><span class="av">AH</span><div><b>Ahmed's assistant</b><small>Answers from my CV · English / العربية</small></div></div>
+  <div id="log" aria-live="polite"></div>
+  <div class="sg" id="sg"></div>
+  <form class="ci" id="cf" autocomplete="off"><input id="cq" placeholder="Ask anything… / اسأل أي شي" aria-label="Your question"><button class="btn p" type="submit">Ask</button></form>
+ </div>
+</div></section>
 
-        <div class="cta">
-          <a class="btn primary" href="#projects">Explore Projects</a>
-          <a class="btn ghost" href="#contact">Contact</a>
-        </div>
+<style>
+.cta-band{background:var(--acc);color:#fff;padding:90px 0;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.18) 1.2px,transparent 1.3px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.cta-band .w{position:relative}
+.cta-band h2{font-size:clamp(34px,5vw,60px);max-width:760px}
+.cta-band p{color:#dfe6ff;max-width:560px;margin:0 0 30px}
+.cl{display:flex;flex-wrap:wrap;gap:12px}
+.cl .btn{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}.cl .btn:hover{border-color:#fff}
+.cl .btn.p{background:#fff;color:var(--acc);border-color:#fff}
+#cp{margin-top:14px;min-height:1.4em;color:#fff;font-size:14px}
+footer{background:var(--night);color:#8796b2;font-size:13.5px;padding:26px 0}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<section class="cta-band" id="contact"><div class="w">
+ <h2 class="rv">Need someone who keeps IT running? Let's talk.</h2>
+ <p class="rv">Open to IT Support, Service Desk, Network and Digital Transformation roles – available immediately and ready to relocate anywhere in Saudi Arabia.</p>
+ <div class="cl">
+  <a class="btn p" href="mailto:ahmedfa054@gmail.com">ahmedfa054@gmail.com</a>
+  <button class="btn" type="button" id="copy">Copy email</button>
+  <a class="btn" href="https://wa.me/966547021805" target="_blank" rel="noopener">WhatsApp · +966 54 702 1805</a>
+  <a class="btn" href="https://www.linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noopener">LinkedIn</a>
+ </div>
+ <div id="cp" aria-live="polite"></div>
+</div></section>
+<footer><div class="w"><span>© 2026 Ahmed Al-Harbi</span><span>Riyadh, Saudi Arabia · Built with care</span></div></footer>
 
-        <div class="chips" aria-label="Keywords">
-          <span class="chip">Windows • Linux</span>
-          <span class="chip">TCP/IP • Routing</span>
-          <span class="chip">Troubleshooting</span>
-          <span class="chip">System Setup</span>
-          <span class="chip">Documentation</span>
-          <span class="chip">Security+</span>
-        </div>
-      </div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      <aside class="card side">
-        <div class="panel">
-          <div class="avatarRow">
-            <div class="avatar" aria-hidden="true">AA</div>
-            <div>
-              <b>Quick Profile</b>
-              <p style="margin-top:6px">
-                Saudi Arabia • Arabic (Native) • English (Good)
-              </p>
-            </div>
-          </div>
+/* ================= data ================= */
+const JOBS=[
+ {w:'Jan – Nov 2026',p:'Madinah · Tamheer',t:'Digital Transformation & IT Specialist',o:'Deanship of IT – Islamic University of Madinah',b:[
+  '<b>Led a 21-member team</b> reviewing <b>63 entities</b> against DGA standards, reaching <b>84% completion</b>.',
+  'Provided end-user technical support and resolved day-to-day IT and access issues for staff.',
+  'Tested user roles and permissions (access control) and validated service readiness before go-live.',
+  'Managed university web content through CMS platforms and prepared technical and governance documentation.',
+  'Contributed to a RAG-based chatbot prototype and set up Firebase analytics to measure service usage.']},
+ {w:'Jun – Aug 2024',p:'Madinah · Co-op',t:'IT Intern',o:'Ministry of Communications and Information Technology (MCIT)',b:[
+  'Supported end users with technical issues, software installation and device setup.',
+  'Assisted with basic network troubleshooting and followed internal IT procedures.',
+  'Prepared daily and weekly reports and documented technical procedures.']}
+];
+const STEPS=[['Student request','A room reservation is submitted online'],['Role-based review','Each staff role sees only what it is allowed to'],['Status tracking','Students and rooms updated in one place'],['Less paperwork','The housing office works from one system']];
+const AREAS=[['all','All'],['sup','IT Support'],['net','Networking'],['sec','Security'],['dt','Digital Transformation'],['soft','People']];
+const SKILLS=[['Help Desk Support','sup'],['Troubleshooting','sup'],['Installation & Setup','sup'],['Windows','sup'],['Linux','sup'],['Microsoft 365','sup'],
+ ['Computer Networking','net'],['TCP/IP','net'],['Network Troubleshooting','net'],
+ ['Access Control','sec'],['Security Fundamentals','sec'],['CompTIA Security+','sec'],['Software Testing','sec'],
+ ['DGA Standards','dt'],['IT Governance','dt'],['CMS','dt'],['Technical Documentation','dt'],['Firebase Analytics','dt'],
+ ['Team Leadership','soft'],['Communication','soft'],['Teamwork','soft']];
+const CERTS=[['CompTIA Security+ (SY0-701)','Issued Dec 2025 · valid until Dec 2028'],['B.Sc. Information Technology','Islamic University of Madinah · 2020–2025 · GPA 4.24/5'],['Kanz AI Training Hackathon','Participation · Jul 2026'],['Network+ & CySA+','Preparation courses · 2025']];
 
-          <div class="stats">
-            <div class="stat"><div class="n">2025</div><div class="l">Graduated</div></div>
-            <div class="stat"><div class="n">4.24</div><div class="l">GPA / 5.00</div></div>
-          </div>
-        </div>
+/* ================= render ================= */
+$('jobs').innerHTML=JOBS.map(j=>`<article class="job rv"><div><div class="when">${j.w}</div><div class="where">${j.p}</div></div><div><h3>${j.t}</h3><div class="org">${j.o}</div><ul>${j.b.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+$('steps').innerHTML=STEPS.map((s,i)=>`<div class="st${i?'':' on'}" tabindex="0" role="button"><span class="n">${i+1}</span><div><b>${s[0]}</b><small>${s[1]}</small></div></div>`).join('');
+$('fl').innerHTML=AREAS.map((a,i)=>`<button type="button" data-a="${a[0]}" class="${i?'':'on'}" aria-pressed="${!i}">${a[1]}</button>`).join('');
+$('sk').innerHTML=SKILLS.map(s=>`<span data-a="${s[1]}">${s[0]}</span>`).join('');
+$('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('fl').children){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)}
+ for(const s of $('sk').children)s.classList.toggle('off',b.dataset.a!=='all'&&s.dataset.a!==b.dataset.a)});
+{const els=[...$('steps').children];let i=0,t;const set=k=>{i=k;els.forEach((e,j)=>e.classList.toggle('on',j===k))};
+ els.forEach((e,k)=>{const go=()=>{set(k);clearInterval(t)};e.addEventListener('click',go);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();go()}})});
+ if(!RM)t=setInterval(()=>set((i+1)%els.length),2400);}
 
-        <div class="panel" id="highlights">
-          <b>Highlights</b>
-          <p>
-            • Strong troubleshooting mindset<br/>
-            • Clear documentation & reporting<br/>
-            • Security+ aligned fundamentals<br/>
-            • Customer support & issue tracking
-          </p>
-        </div>
+/* ================= topology map ================= */
+{const NS='http://www.w3.org/2000/svg',svg=$('map');
+ const ic={
+  users:'M-8 7c0-5 4-7 8-7s8 2 8 7M0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8',
+  desk:'M-9-6h18v11h-18zM-4 9h8M0 5v4',
+  sw:'M-10-4h20v8h-20zM-6 0h.1M-2 0h.1M2 0h.1M6 0h.1',
+  fw:'M0-10l8 3v5c0 5-4 8-8 10-4-2-8-5-8-10v-5z',
+  key:'M-3 0a4 4 0 1 1 0 .1M1 0h9M7 0v4M10 0v3',
+  web:'M-9-8h18v16h-18zM-9-3h18',
+  dga:'M-7-9h10l4 4v14h-14zM-3 0h6M-3 4h6',
+  ai:'M-8-6h16v10h-9l-5 4v-4h-2zM-3-1h.1M3-1h.1'};
+ const N=[
+  ['users',70,95,'End users','I supported staff day to day at the Deanship of IT and during my MCIT internship – the people every system exists for.'],
+  ['desk',200,55,'Help desk','Troubleshooting, software installation and device setup, with daily and weekly reporting.'],
+  ['sw',310,190,'Core network','Networking and TCP/IP fundamentals, plus hands-on basic network troubleshooting.'],
+  ['fw',470,80,'Security','CompTIA Security+ certified (SY0-701) – security fundamentals I apply to everyday IT work.'],
+  ['key',170,240,'Access control','Tested user roles and permissions before go-live, and built role-based access into the housing system.'],
+  ['web',470,280,'Web & CMS','Managed university web content through CMS platforms and prepared technical documentation.'],
+  ['dga',90,330,'DGA standards','Led a 21-member team reviewing 63 entities against Digital Government Authority standards – 84% completion.'],
+  ['ai',560,190,'AI & analytics','Contributed to a RAG-based chatbot prototype and set up Firebase analytics to measure service usage.']];
+ const L=[[0,1],[1,2],[0,4],[4,2],[2,3],[3,7],[2,5],[5,7],[4,6],[6,2],[2,7]];
+ const paths=L.map(([a,b])=>{const p=document.createElementNS(NS,'path'),A=N[a],B=N[b],mx=(A[1]+B[1])/2,my=(A[2]+B[2])/2-18;
+  p.setAttribute('d',`M${A[1]} ${A[2]} Q${mx} ${my} ${B[1]} ${B[2]}`);p.setAttribute('class','link');svg.appendChild(p);return p});
+ const gp=document.createElementNS(NS,'g');svg.appendChild(gp);
+ const nodes=N.map((n,i)=>{const g=document.createElementNS(NS,'g');g.setAttribute('class','node');g.setAttribute('transform',`translate(${n[1]} ${n[2]})`);g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',n[3]);
+  g.innerHTML=`<circle class="ring" r="25"/><path class="ico" d="${ic[n[0]]}"/><text y="44" text-anchor="middle">${n[3]}</text>`;svg.appendChild(g);
+  const pick=()=>{nodes.forEach(x=>x.classList.toggle('on',x===g));$('info').innerHTML=`<b>${esc(n[3])}</b><p>${esc(n[4])}</p>`;
+   paths.forEach((p,k)=>{const on=L[k].includes(i);p.style.stroke=on?'#3d5cff':'';p.style.strokeWidth=on?'2.4':''})};
+  g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});return g});
+ // packets
+ const P=Array.from({length:9},(_,k)=>{const c=document.createElementNS(NS,'circle');c.setAttribute('r','3.2');c.setAttribute('class','pkt');gp.appendChild(c);return{c,p:paths[k%paths.length],t:Math.random(),v:.0025+Math.random()*.003}});
+ const lens=paths.map(p=>p.getTotalLength());
+ let on=true;const tick=()=>{for(const k of P){k.t+=k.v;if(k.t>1){k.t=0;k.p=paths[Math.floor(Math.random()*paths.length)]}const L2=lens[paths.indexOf(k.p)],pt=k.p.getPointAtLength(k.t*L2);k.c.setAttribute('cx',pt.x);k.c.setAttribute('cy',pt.y);k.c.setAttribute('opacity',Math.sin(k.t*Math.PI).toFixed(2))}if(on)requestAnimationFrame(tick)};
+ if(RM){P.forEach(k=>k.c.remove())}else{const io=new IntersectionObserver(es=>{const was=on;on=es[0].isIntersecting;if(on&&!was)requestAnimationFrame(tick)});io.observe(svg);requestAnimationFrame(tick)}}
 
-        </div>
-      </aside>
-    </section>
+/* ================= typed roles ================= */
+{const R=['IT Support & Networking','Digital Transformation','CompTIA Security+ certified','Help desk & troubleshooting'],el=$('ty');
+ if(!RM){let r=0,c=R[0].length,del=true;const go=()=>{if(del){if(--c<=0){del=false;r=(r+1)%R.length}}else if(++c>=R[r].length){del=true;el.textContent=R[r];return setTimeout(go,1900)}el.textContent=R[r].slice(0,Math.max(c,0));setTimeout(go,del?32:65)};setTimeout(go,2400)}}
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section card pad">
-      <div class="secHead">
-        <div>
-          <h2>Featured Projects</h2>
-        </div>
-      </div>
+/* ================= reveal, counters, progress ================= */
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.n,d=+(el.dataset.d||0),s=el.dataset.s?`<em>${el.dataset.s}</em>`:'';
+  if(RM){el.innerHTML=to.toFixed(d)+s;return}const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1400);el.innerHTML=(to*(1-(1-k)**3)).toFixed(d)+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.5});
+ document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+ const pr=$('prog');addEventListener('scroll',()=>{const h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});}
 
-      <div class="featured">
-        <article class="feat">
-          <h3>University Housing System</h3>
-          <p>
-            Graduation project for managing university housing operations. Adopted by the university due to quality and usefulness.
-          </p>
-          <div class="meta">
-            <span class="pill2">Graduation Project</span>
-            <span class="pill2 alt">Adopted</span>
-            <span class="pill2">Operations</span>
-          </div>
+/* ================= terminal ================= */
+{const out=$('tout'),inp=$('tcmd'),H=[];let hi=0;
+ const pr=(h,c)=>{const d=document.createElement('div');if(c)d.className=c;d.innerHTML=h;out.appendChild(d);out.scrollTop=out.scrollHeight};
+ const C={
+  help:()=>`<span class="k">commands</span>\n  whoami      who I am\n  experience  where I've worked\n  project     my graduation project\n  skills      what I can do\n  certs       credentials\n  contact     reach me\n  cv          download my CV\n  ask         open my assistant\n  clear       clear screen`,
+  whoami:()=>`Ahmed Al-Harbi\nIT graduate · CompTIA Security+ · IT Support, Networking & Digital Transformation\n<span class="k">● available immediately</span> – Riyadh, Saudi Arabia`,
+  experience:()=>JOBS.map(j=>`<span class="c">${j.t}</span> @ ${j.o}\n  <span class="m">${j.w} · ${j.p}</span>`).join('\n\n'),
+  project:()=>`<span class="c">University Housing Management System</span>\n  graduation project → officially adopted by the university\n  reservations · student tracking · role-based access control`,
+  skills:()=>AREAS.slice(1).map(a=>`<span class="c">${a[1].padEnd(22)}</span>${SKILLS.filter(s=>s[1]===a[0]).map(s=>s[0]).join(', ')}`).join('\n'),
+  certs:()=>CERTS.map(c=>`<span class="c">${c[0]}</span>\n  <span class="m">${c[1]}</span>`).join('\n'),
+  contact:()=>`email     ahmedfa054@gmail.com\nphone     +966 54 702 1805\nlinkedin  linkedin.com/in/ahmedfahdalharbi`,
+  cv:()=>{const a=document.createElement('a');a.href='Ahmed-cv.pdf';a.download='';document.body.appendChild(a);a.click();a.remove();return 'downloading Ahmed-cv.pdf …'},
+  ask:()=>{location.hash='ask';setTimeout(()=>$('cq').focus(),450);return 'opening assistant …'},
+  ls:()=>'experience  project  skills  certs  contact  Ahmed-cv.pdf',
+  ping:()=>'PING ahmed: 64 bytes – reply in 1 business day ✔',
+  sudo:a=>/hire/.test(a)?`<span class="k">[sudo] access granted ✔</span>\nExcellent decision. Email: ahmedfa054@gmail.com`:'usage: sudo hire ahmed'};
+ const run=raw=>{const s=raw.trim();if(!s)return;H.push(s);hi=H.length;pr(`<span class="k">$</span> ${esc(s)}`);const [c,...r]=s.split(/\s+/),k=c.toLowerCase();
+  if(k==='clear'){out.innerHTML='';return}const f=C[k];pr(f?f(r.join(' ')):`command not found: ${esc(c)} – try <span class="c">help</span>`)};
+ $('tf').addEventListener('submit',e=>{e.preventDefault();run(inp.value);inp.value=''});
+ inp.addEventListener('keydown',e=>{if(e.key==='ArrowUp'&&hi>0){inp.value=H[--hi];e.preventDefault()}else if(e.key==='ArrowDown'){hi=Math.min(H.length,hi+1);inp.value=H[hi]||''}});
+ $('tc').innerHTML=['whoami','experience','skills','ping','sudo hire ahmed'].map(c=>`<button type="button">${c}</button>`).join('');
+ $('tc').addEventListener('click',e=>{const b=e.target.closest('button');if(b)run(b.textContent)});
+ pr('<span class="m">Last login: today on ttys001</span>');pr('Welcome to Ahmed\'s terminal. Type <span class="c">help</span> or tap a command.');}
 
-          <div class="divider"></div>
+/* ================= assistant (answers only from the CV) ================= */
+{const log=$('log'),q=$('cq');
+ const KB=[
+  {k:['who','about','yourself','introduce','summary','من انت','عرفني','نفسك','نبذة','مين'],en:`I'm Ahmed Al-Harbi – an IT graduate from the Islamic University of Madinah (GPA 4.24/5) and CompTIA Security+ certified. I focus on IT support, networking and digital transformation, and I'm available immediately.`,ar:`أنا أحمد الحربي، خريج تقنية معلومات من الجامعة الإسلامية بمعدل 4.24 من 5، وحاصل على CompTIA Security+. أركز على الدعم الفني والشبكات والتحول الرقمي، وجاهز للمباشرة فوراً.`},
+  {k:['experience','work','job','deanship','tamheer','university','خبر','عمل','تمهير','عمادة'],en:`At the Deanship of IT, Islamic University of Madinah (Jan–Nov 2026, Tamheer):\n• Led a 21-member team reviewing 63 entities against DGA standards – 84% completion\n• Provided end-user technical support and resolved access issues\n• Tested user roles and permissions before go-live\n• Managed web content via CMS and prepared governance documentation\n• Contributed to a RAG-based chatbot prototype and Firebase analytics\n\nBefore that: IT intern at the Ministry of Communications and IT (Jun–Aug 2024).`,ar:`في عمادة تقنية المعلومات بالجامعة الإسلامية (يناير–نوفمبر 2026، تمهير):\n• قدت فريق من 21 شخص في مراجعة 63 جهة وفق معايير هيئة الحكومة الرقمية – نسبة إنجاز 84%\n• قدمت الدعم الفني للمستخدمين وحل مشاكل الصلاحيات\n• اختبرت أدوار وصلاحيات المستخدمين قبل الإطلاق\n• أدرت محتوى الموقع عبر CMS وأعددت وثائق الحوكمة\n• ساهمت في نموذج روبوت محادثة وتحليلات Firebase\n\nوقبلها: متدرب تقنية معلومات في وزارة الاتصالات وتقنية المعلومات (يونيو–أغسطس 2024).`},
+  {k:['mcit','ministry','intern','وزارة','الوزارة','تدريب تعاوني'],en:`At the Ministry of Communications and IT (Jun–Aug 2024) I supported end users, installed software and set up devices, helped with basic network troubleshooting, and wrote daily and weekly reports.`,ar:`في وزارة الاتصالات وتقنية المعلومات (يونيو–أغسطس 2024) دعمت المستخدمين، وثبّت البرامج وجهزت الأجهزة، وساعدت في استكشاف أعطال الشبكة الأساسية، وأعددت تقارير يومية وأسبوعية.`},
+  {k:['dga','digital government','63','84','team','lead','هيئة الحكومة','فريق','قياس','معايير'],en:`I led a 21-member team that reviewed 63 entities against Digital Government Authority (DGA) standards and reached 84% completion, preparing evidence files and governance documents along the way.`,ar:`قدت فريق من 21 شخص راجعنا 63 جهة وفق معايير هيئة الحكومة الرقمية ووصلنا لنسبة إنجاز 84%، مع إعداد ملفات الإثبات ووثائق الحوكمة.`},
+  {k:['skill','tools','know','technolog','network','tcp','windows','linux','مهار','تعرف','شبكات','أدوات'],en:`IT support: help desk, troubleshooting, installation & setup, Windows, Linux, Microsoft 365.\nNetworking: computer networking, TCP/IP, network troubleshooting.\nSecurity: access control, security fundamentals (Security+), software testing.\nDigital transformation: DGA standards, IT governance, CMS, documentation, Firebase analytics.`,ar:`الدعم الفني: مكتب المساعدة، استكشاف الأعطال، التثبيت والتجهيز، Windows وLinux وMicrosoft 365.\nالشبكات: أساسيات الشبكات وTCP/IP واستكشاف أعطال الشبكة.\nالأمن: إدارة الصلاحيات وأساسيات الأمن (Security+) واختبار الأنظمة.\nالتحول الرقمي: معايير هيئة الحكومة الرقمية، الحوكمة، CMS، التوثيق، تحليلات Firebase.`},
+  {k:['cert','security+','comptia','certificate','شهاد','سكيورتي','كومبتيا'],en:`I hold CompTIA Security+ (SY0-701), issued Dec 2025 and valid until Dec 2028. I've also completed Network+ and CySA+ preparation courses and the Kanz AI Training Hackathon.`,ar:`عندي شهادة CompTIA Security+ (SY0-701) صادرة ديسمبر 2025 وصالحة حتى ديسمبر 2028. وأخذت دورات تحضيرية لـ Network+ وCySA+، وشاركت في هاكاثون كنز للذكاء الاصطناعي.`},
+  {k:['ccna','cisco','سيسكو'],en:`CCNA isn't among my certifications. My certification is CompTIA Security+, plus Network+ and CySA+ preparation courses.`,ar:`ما عندي شهادة CCNA. شهادتي CompTIA Security+، ومعها دورات تحضيرية لـ Network+ وCySA+.`},
+  {k:['project','housing','graduation','built','مشروع','السكن','تخرج'],en:`My graduation team built the University Housing Management System, which the university officially adopted. It handles room reservations, student tracking and status management, with role-based access control.`,ar:`فريق مشروع تخرجي بنى نظام إدارة السكن الجامعي واعتمدته الجامعة رسمياً. يدير حجز الغرف ومتابعة الطلاب والحالات، مع صلاحيات حسب دور كل مستخدم.`},
+  {k:['education','degree','gpa','study','graduat','دراس','معدل','جامعة','تخصص','بكالوريوس'],en:`B.Sc. in Information Technology, Islamic University of Madinah (2020–2025), GPA 4.24 out of 5.`,ar:`بكالوريوس تقنية معلومات من الجامعة الإسلامية بالمدينة المنورة (2020–2025) بمعدل 4.24 من 5.`},
+  {k:['availab','start','notice','join','when','relocat','riyadh','location','city','متى','تباشر','متاح','الرياض','تنتقل','مدينة','وين'],en:`I'm available immediately and ready to relocate to any city in Saudi Arabia – including Riyadh.`,ar:`متاح أباشر فوراً، وجاهز أنتقل لأي مدينة في المملكة بما فيها الرياض.`},
+  {k:['looking','position','type of','interest','وش تدور','وظيفة','مسمى','تبحث'],en:`I'm looking for IT Support, Service Desk, Network or Digital Transformation roles.`,ar:`أبحث عن وظيفة في الدعم الفني أو مكتب الخدمة أو الشبكات أو التحول الرقمي.`},
+  {k:['contact','email','phone','reach','whatsapp','تواصل','ايميل','إيميل','جوال','رقم','واتس'],en:`Email: ahmedfa054@gmail.com\nPhone / WhatsApp: +966 54 702 1805\nLinkedIn: linkedin.com/in/ahmedfahdalharbi`,ar:`الإيميل: ahmedfa054@gmail.com\nالجوال / واتساب: ‎+966 54 702 1805\nلينكدإن: linkedin.com/in/ahmedfahdalharbi`},
+  {k:['cv','resume','السيرة','سي في'],en:`Grab my CV with the "Download CV" button at the top of the page.`,ar:`تقدر تحمّل سيرتي من زر "Download CV" أعلى الصفحة.`},
+  {k:['language','english','arabic','لغة','انجليزي','إنجليزي'],en:`Arabic is my native language, and I work in English at an intermediate level.`,ar:`العربية لغتي الأم، وأشتغل بالإنجليزي بمستوى متوسط.`},
+  {k:['chatbot','rag',' ai','firebase','ذكاء','روبوت','شات'],en:`At the Deanship of IT I contributed to a RAG-based chatbot prototype to improve digital services, and set up Firebase analytics to measure how services were used.`,ar:`في عمادة تقنية المعلومات ساهمت في نموذج أولي لروبوت محادثة بتقنية RAG لتحسين الخدمات الرقمية، وجهزت تحليلات Firebase لقياس استخدام الخدمات.`},
+  {k:['salary','pay','راتب'],en:`Happy to discuss compensation directly – reach me at ahmedfa054@gmail.com.`,ar:`يسعدني نتناقش في الراتب مباشرة، تواصل معي على ahmedfa054@gmail.com.`},
+  {k:['hi','hello','hey','salam','السلام','هلا','مرحبا','اهلا'],en:`Hi! Ask me about Ahmed's experience, skills, certifications, project or availability.`,ar:`هلا والله! اسألني عن خبرات أحمد أو مهاراته أو شهاداته أو مشروعه أو متى يقدر يباشر.`}];
+ const ar=s=>/[\u0600-\u06FF]/.test(s);
+ const answer=s=>{const t=' '+s.toLowerCase()+' ';let best=null,sc=0;for(const e of KB){let v=0;for(const w of e.k)if(t.includes(w))v+=w.length;if(v>sc){sc=v;best=e}}
+  if(!best)return ar(s)?'ما عندي جواب على هذا من سيرتي. تقدر تسأل أحمد مباشرة على ahmedfa054@gmail.com، أو اسأل عن الخبرات أو المهارات أو الشهادات.':`That isn't in Ahmed's CV. You can ask him directly at ahmedfa054@gmail.com – or try asking about his experience, skills or certifications.`;
+  return ar(s)?best.ar:best.en};
+ const add=(t,w)=>{const d=document.createElement('div');d.className='m '+w;if(ar(t))d.dir='rtl';d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight};
+ const ask=s=>{s=s.trim();if(!s)return;add(s,'u');const d=document.createElement('div');d.className='dots';d.innerHTML='<i></i><i></i><i></i>';log.appendChild(d);log.scrollTop=log.scrollHeight;setTimeout(()=>{d.remove();add(answer(s),'b')},RM?0:650)};
+ $('cf').addEventListener('submit',e=>{e.preventDefault();ask(q.value);q.value=''});
+ $('sg').innerHTML=['What is your experience?','Which certifications?','Tell me about the project','When can you start?','وش مهاراتك؟'].map(x=>`<button type="button">${esc(x)}</button>`).join('');
+ $('sg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(b.textContent)});
+ add("Hi! I'm Ahmed's assistant. Ask me anything about his experience, skills or availability – in English or Arabic.",'b');}
 
-          <ul class="bullets">
-            <li><b>My role:</b> Requirements, UI/UX, database planning, testing, documentation.</li>
-            <li><b>Outcome:</b> Improved workflow and reduced manual effort for housing operations.</li>
-          </ul>
-        </article>
-
-      
-
-          <div class="divider"></div>
-
-          <ul class="bullets">
-            <li><b>Focus:</b> clean typography, strong hierarchy, and mobile responsiveness.</li>
-            <li><b>Next:</b> Publish link on LinkedIn → Featured + add 2–3 project screenshots.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- SKILLS + CERTS -->
-    <section class="section grid2">
-      <div id="skills" class="card pad">
-        <div class="secHead">
-          <div><h2>Skills</h2><p>Short, clear, and ATS-friendly.</p></div>
-        </div>
-
-        <div class="chips">
-          <span class="chip">Technical Support</span>
-          <span class="chip">Troubleshooting</span>
-          <span class="chip">Windows</span>
-          <span class="chip">Linux</span>
-          <span class="chip">TCP/IP</span>
-          <span class="chip">Routing (Basics)</span>
-          <span class="chip">Installation & Setup</span>
-          <span class="chip">User Support</span>
-          <span class="chip">Documentation</span>
-          <span class="chip">Microsoft Office</span>
-        </div>
-      </div>
-
-      <div id="certs" class="card pad">
-        <div class="secHead">
-          <div><h2>Certifications</h2><p>Core credentials for cybersecurity.</p></div>
-        </div>
-
-        <div class="chips">
-          <span class="chip">CompTIA Security+ (SY0-701)</span>
-          <span class="chip">CompTIA Network+</span>
-          <span class="chip">CompTIA CySA+</span>
-          <span class="chip">Cybersecurity Introduction (2024)</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE + EDUCATION -->
-    <section class="section grid2">
-      <div id="experience" class="card pad">
-        <div class="secHead">
-          <div><h2>Experience</h2><p>Hands-on internship with real deliverables.</p></div>
-        </div>
-
-        <div class="timeline">
-          <div class="titem">
-            <div class="pin"></div>
-            <div>
-              <b>IT Intern — Ministry of Communications and Information Technology</b>
-              <small>Jun 23, 2024 – Aug 1, 2024</small>
-              <small>
-                • Troubleshooting and resolving user issues<br/>
-                • Installing software and configuring devices<br/>
-                • Daily/weekly reporting and documentation
-              </small>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div id="education" class="card pad">
-        <div class="secHead">
-          <div><h2>Education</h2><p>Academic background.</p></div>
-        </div>
-
-        <div class="timeline">
-          <div class="titem">
-            <div class="pin"></div>
-            <div>
-              <b>Bachelor of Information Technology</b>
-              <small>Islamic University of Madinah</small>
-              <small>Graduated: June 2025 • GPA: 4.24 / 5.00</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section card pad">
-      <div class="secHead">
-        <div><h2>Contact</h2><p>Let’s connect for IT / cybersecurity opportunities.</p></div>
-      </div>
-
-      <div class="links">
-        <a class="link" href="mailto:ahmedfa054@gmail.com">ahmedfa054@gmail.com</a>
-        <a class="link" href="tel:+966547021805">+966 54 702 1805</a>
-        <a class="link" href="https://wa.me/966547021805" target="_blank" rel="noreferrer">WhatsApp</a>
-        <a class="link" href="https://linkedin.com/in/ahmedfahdalharbi" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a class="link" href="Ahmed-cv.pdf" download>Download CV</a>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div>© <span id="year"></span> Ahmed Alharbi</div>
-    </footer>
-  </main>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ahmedfa054@gmail.com');$('cp').textContent='Email copied ✔'}catch{$('cp').textContent='ahmedfa054@gmail.com'}});
+}
+</script>
 </body>
 </html>
